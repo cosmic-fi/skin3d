@@ -1,4 +1,4 @@
-<a href="https://skin3d.cosmicfi.dev" target="_blank">
+<a href="https://skin3d.vercel.app" target="_blank">
 	<img width="2805" height="1499" alt="Frame 45" src="https://github.com/user-attachments/assets/8a7f7fce-3cd3-4103-9984-cbf2f657a48b" />
 </a>
 
